@@ -1,0 +1,12 @@
+{
+    "ticket1.jpg": {
+        "merchant": "SNCF",
+        "date": "2023-10-15",
+        "total_amount": 45.50
+    },
+    "ticket2.jpg": {
+        "merchant": "Restaurant Le Petit Chef",
+        "date": "2023-11-02",
+        "total_amount": 23.90
+    }
+}
